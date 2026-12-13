@@ -1,0 +1,8 @@
+command_id: DA28.2AF128.224C30|fc=1,c=14
+test_cases:
+- expected_values:
+    CHEVROLET_LNG_G: -0.12742
+  response: 142AF12805624C30FFB0
+- expected_values:
+    CHEVROLET_LNG_G: -0.01274
+  response: 142AF12805624C30FFF8

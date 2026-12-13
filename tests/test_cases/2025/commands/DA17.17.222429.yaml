@@ -1,0 +1,5 @@
+command_id: DA17.17.222429
+test_cases:
+- expected_values:
+    CHEVROLET_HVBAT_NOM_V: 392.67188
+  response: 18DAF11705622429622B

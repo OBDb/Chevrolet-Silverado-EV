@@ -1,0 +1,8 @@
+command_id: DA1D.2233E5
+test_cases:
+- expected_values:
+    CHEVROLET_HVBAT_V_V2: 12.9
+  response: 18DAF11D046233E581
+- expected_values:
+    CHEVROLET_HVBAT_V_V2: 13.4
+  response: 18DAF11D046233E586

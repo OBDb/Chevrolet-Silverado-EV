@@ -1,0 +1,5 @@
+command_id: DA40.40.224127
+test_cases:
+- expected_values:
+    CHEVROLET_HVBAT_T_A: 13.1875
+  response: 18DAF1400562412701A6

@@ -1,0 +1,6 @@
+command_id: DA28.2AF128.224A7C|fc=1,c=14
+test_cases:
+- expected_values:
+    CHEVROLET_2500_BP: 1000
+    CHEVROLET_BP: 0
+  response: 142AF12804624A7C0A
