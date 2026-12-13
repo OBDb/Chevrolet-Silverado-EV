@@ -1,0 +1,8 @@
+command_id: DA40.40.22448F
+test_cases:
+- expected_values:
+    CHEVROLET_ODO_V2: 46038.98438
+  response: 18DAF1400762448F002CF5BF
+- expected_values:
+    CHEVROLET_ODO_V2: 46039.4375
+  response: 18DAF1400762448F002CF5DC

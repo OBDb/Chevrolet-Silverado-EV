@@ -1,0 +1,8 @@
+command_id: DA40.40.2240E5
+test_cases:
+- expected_values:
+    CHEVROLET_HVBAT_COOL_T1: 30.78125
+  response: 18DAF140056240E503D9
+- expected_values:
+    CHEVROLET_HVBAT_COOL_T1: 33.4375
+  response: 18DAF140056240E5042E
